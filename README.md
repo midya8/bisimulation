@@ -18,7 +18,7 @@ One thing this is not: a statement about LLMs, policies, real software, or deplo
 - Every left/right attack for each removed pair, every same-label candidate response, its target pair, and its previous-round status.
 - A deterministic first-failed-attack witness for each removed pair, as a topologically ordered modal formula DAG with truth sets and depth.
 - Greatest-fixed-point equivalence classes and quotient edges.
-- Exact finite trace-language equality, or a shortest distinguishing word via paired reachable-subset BFS, not bounded trace sampling.
+- Trace-language equality decided exactly, or a shortest distinguishing word via paired reachable-subset BFS, not bounded trace sampling.
 - A complete downloadable canonical report, independently replayable without calling the analyzer.
 
 ## Picking a semantics
